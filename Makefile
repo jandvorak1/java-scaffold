@@ -214,7 +214,7 @@ test: build
 # Integration testing the application	
 it:
 	@echo "Integration testing..."
-	@$(MAVEN) integration-test -P$(PLATFORM)
+	@$(MAVEN) test-compile failsafe:integration-test failsafe:verify -P$(PLATFORM)	
 	@echo "Integration testing done."
 
 # Documenting the application
